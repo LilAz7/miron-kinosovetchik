@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+    <html Lang="ru">
+  
+            <meta charset="UTF-8">
+            <title>Мой первый сайт с мозгами</h1>
+                <p>Напиши как ты сея чувствуешь</p>
+  
+                <from method="post">
+                    <textarea name="message" rows="4" cols="50"
+                     placeholder="=Например: Сегодня худший день!"
+                     required>{{ user_text}}</textarea><br>
+                     <button type ="submit">Анализировать</button>
+                </from>
+
+                {% if recommendation  %}
+                <div class="result">
+                <h3>РЕкомендация:</h3>
+                    <P>{{ recommendation }}</P>
+                    </div>
+    
+</body>
+</html>
