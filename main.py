@@ -20,7 +20,7 @@ def index():
         label = result["label"]
 
         if label == "POSITIVE":
-            recommendation = "У ТЕБЯ ХОРОШЕЕ НАСТОРЕНИЕ!"
+            recommendation = "У ТЕБЯ ХОiuytfdfghРОШЕЕ НАСТОРЕНИЕ!"
         elif label == "NEGATIVE":
             recommendation = "Ты немноого грустишь"
         else:
